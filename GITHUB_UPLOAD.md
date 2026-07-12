@@ -15,7 +15,7 @@ git init
 git branch -M main
 git add .
 git commit -m "Initial commit: NBA functional archetypes analysis"
-git remote add origin https://github.com/USERNAME/nba-functional-archetypes.git
+git remote add origin https://github.com/naor7749/nba-functional-archetypes.git
 
 git push -u origin main
 ```
