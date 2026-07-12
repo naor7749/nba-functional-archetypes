@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data files are intentionally excluded
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pickle
+*.pkl
+
+# Large intermediate artifacts
+*.npy
+*.npz
+*.sqlite
+*.db
+
+# Logs and checkpoints
+*.log
+*checkpoint*
+position_removed_final.csv
+
+# Keep documentation files inside data/
+!data/README.md
